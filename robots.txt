@@ -1,3 +1,16 @@
+User-agent: facebookexternalhit
+Allow: /en/activities/
+Allow: /mk/activities/
+Allow: /sq/activities/
+Allow: /assets/projects/creative-holiday-gathering-cover.png
+Disallow: /
+
+User-agent: Facebot
+Allow: /en/activities/
+Allow: /mk/activities/
+Allow: /sq/activities/
+Allow: /assets/projects/creative-holiday-gathering-cover.png
+Disallow: /
+
 User-agent: *
 Disallow: /
-# Development copy: remove this restriction once approved and published.
